@@ -6,6 +6,10 @@
       <div class="space-y-6 md:space-y-10 text-left w-full mb-12 md:mb-16">
         <p data-aos="fade-up" 
            class="text-lg md:text-2xl xl:text-3xl text-black leading-relaxed max-w-3xl font-normal text-justify">
+            Bukan hanya menghasilkan identitas visual, tapi membantu brand menemukan kesadaran dan kritisasi berpikir dalam pembentukannya.
+          </p>
+        <p data-aos="fade-up" 
+           class="text-lg md:text-2xl xl:text-3xl text-black leading-relaxed max-w-3xl font-normal text-justify">
               Kami tidak memulai dari warna, bentuk, atau moodboard. Kami memulai dari kesadaran: siapa kamu, apa yang kamu rasakan, apa yang ingin kamu ubah. Dari sana, visual berkembang secara natural.
       
         </p>

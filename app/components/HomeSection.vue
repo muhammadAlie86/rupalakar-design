@@ -46,6 +46,7 @@
     <div data-aos="fade-up" >
       <HomeWeDoSection />
     </div>
+    
      
         
     <div class=" px-6" >
